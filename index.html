@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Список задач</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app">
+    <h1>Список задач</h1>
+
+    <section class="controls">
+      <label for="newTodo" class="visually-hidden">Новая задача</label>
+      <input id="newTodo" type="text" placeholder="Новая задача" maxlength="50">
+      <button id="addBtn">Добавить</button>
+
+      <div class="filters" role="toolbar" aria-label="Фильтры задач">
+        <button class="filter active" data-filter="all">Все</button>
+        <button class="filter" data-filter="active">Невыполненные</button>
+        <button class="filter" data-filter="completed">Выполненные</button>
+      </div>
+    </section>
+
+    <ul id="todoList" class="todo-list" aria-live="polite"></ul>
+
+    <div class="footer">
+      <span id="counter">0 задач</span>
+      <button id="clearCompleted">Удалить выполненные</button>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
